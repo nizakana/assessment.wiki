@@ -8,4 +8,4 @@ Chrome でしか動作しません。
 - みかん
 
 ### 診断結果
-[こちら]()
+[こちら](https://github.com/nizakana/assessment/wiki/Results)
