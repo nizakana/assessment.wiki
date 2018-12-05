@@ -9,3 +9,7 @@ Chrome でしか動作しません。
 
 ### 診断結果
 [こちら](https://github.com/nizakana/assessment/wiki/Results)
+
+
+あいうえお
+かきくけこ
