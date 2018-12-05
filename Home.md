@@ -11,7 +11,7 @@ Chrome でしか動作しません。
 [こちら](https://github.com/nizakana/assessment/wiki/Results)
 
 
-あいうえお
+****あいうえお
 <BR>かきくけこ
 
 さしすせそ
